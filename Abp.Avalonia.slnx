@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Abp.Avalonia.Application.Contracts/Abp.Avalonia.Application.Contracts.csproj" />
+    <Project Path="src/Abp.Avalonia.Application/Abp.Avalonia.Application.csproj" />
+    <Project Path="src/Abp.Avalonia.DbMigrator/Abp.Avalonia.DbMigrator.csproj" />
+    <Project Path="src/Abp.Avalonia.Domain.Shared/Abp.Avalonia.Domain.Shared.csproj" />
+    <Project Path="src/Abp.Avalonia.Domain/Abp.Avalonia.Domain.csproj" />
+    <Project Path="src/Abp.Avalonia.EntityFrameworkCore/Abp.Avalonia.EntityFrameworkCore.csproj" />
+    <Project Path="src/Abp.Avalonia.HttpApi.Client/Abp.Avalonia.HttpApi.Client.csproj" />
+    <Project Path="src/Abp.Avalonia.HttpApi/Abp.Avalonia.HttpApi.csproj" />
+    <Project Path="src/Abp.Avalonia.Web/Abp.Avalonia.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Abp.Avalonia.Application.Tests/Abp.Avalonia.Application.Tests.csproj" />
+    <Project Path="test/Abp.Avalonia.Domain.Tests/Abp.Avalonia.Domain.Tests.csproj" />
+    <Project Path="test/Abp.Avalonia.EntityFrameworkCore.Tests/Abp.Avalonia.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/Abp.Avalonia.HttpApi.Client.ConsoleTestApp/Abp.Avalonia.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/Abp.Avalonia.TestBase/Abp.Avalonia.TestBase.csproj" />
+    <Project Path="test/Abp.Avalonia.Web.Tests/Abp.Avalonia.Web.Tests.csproj" />
+  </Folder>
+  <Project Path="src/Abp.Avalonia.Desktop/Abp.Avalonia.Desktop.csproj" />
+</Solution>

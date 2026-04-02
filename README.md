@@ -10,7 +10,7 @@ The UI layer, in addition to using Avalonia, also references Suki UI.
 
 * [Avalonia 11.3.2](https://avaloniaui.net/)
 * [SukiUI 6.0.2](https://github.com/kikipoulet/SukiUI)
-* [.NET9.0+ SDK](https://dotnet.microsoft.com/download/dotnet)
+* [.NET10.0+ SDK](https://dotnet.microsoft.com/download/dotnet)
 * [Node v18 or 20](https://nodejs.org/en)
 
 ### Configurations
